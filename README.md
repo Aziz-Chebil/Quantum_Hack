@@ -1,6 +1,6 @@
-# quantum_hack, Finland 2026
+# Quantum Hack, Finland 2026
 
-CTF/hackathon challenge: find the **peak bitstring** (highest-probability measurement outcome) for a set of obfuscated quantum circuits stored as OpenQASM 2.0 files.
+Hackathon challenge: find the **peak bitstring** (highest-probability measurement outcome) for a set of obfuscated quantum circuits stored as OpenQASM 2.0 files.
 
 ---
 
