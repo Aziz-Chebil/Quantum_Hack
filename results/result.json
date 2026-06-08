@@ -1,0 +1,7 @@
+{
+  "bitstring": "0111100111101010001100110101011011110101",
+  "probability": 0.0005,
+  "total_shots": 2000,
+  "circuit_type": "arbitrary",
+  "time": 271.3
+}
